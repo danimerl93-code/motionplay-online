@@ -2,9 +2,9 @@
   "Format": 1,
   "GameId": "ACC",
   "GameName": "Assetto Corsa Competizione",
-  "Version": 3,
+  "Version": 4,
   "Notes": "",
-  "Published": "2026-11-18T16:36:51.5821327+01:00",
+  "Published": "2026-12-07T13:27:58.7585662+01:00",
   "Profile": {
     "Name": "ACC 3DOF",
     "Game": "ACC",
@@ -130,19 +130,19 @@
           {
             "Dof": "Heave",
             "Enabled": true,
-            "WeightPercent": 20,
+            "WeightPercent": 5,
             "Invert": false
           },
           {
             "Dof": "Sway",
             "Enabled": true,
-            "WeightPercent": 15,
+            "WeightPercent": 30,
             "Invert": false
           },
           {
             "Dof": "Surge",
             "Enabled": true,
-            "WeightPercent": 35,
+            "WeightPercent": 30,
             "Invert": false
           },
           {
@@ -207,19 +207,19 @@
           {
             "Dof": "Heave",
             "Enabled": true,
-            "WeightPercent": 20,
+            "WeightPercent": 5,
             "Invert": false
           },
           {
             "Dof": "Sway",
             "Enabled": true,
-            "WeightPercent": 15,
+            "WeightPercent": 30,
             "Invert": false
           },
           {
             "Dof": "Surge",
             "Enabled": true,
-            "WeightPercent": 35,
+            "WeightPercent": 30,
             "Invert": false
           },
           {
@@ -284,7 +284,7 @@
           {
             "Dof": "Heave",
             "Enabled": true,
-            "WeightPercent": 20,
+            "WeightPercent": 30,
             "Invert": false
           },
           {
@@ -296,7 +296,7 @@
           {
             "Dof": "Surge",
             "Enabled": true,
-            "WeightPercent": 80,
+            "WeightPercent": 30,
             "Invert": false
           },
           {

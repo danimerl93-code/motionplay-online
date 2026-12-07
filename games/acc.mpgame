@@ -2,9 +2,9 @@
   "Format": 1,
   "GameId": "ACC",
   "GameName": "Assetto Corsa Competizione",
-  "Version": 4,
+  "Version": 5,
   "Notes": "",
-  "Published": "2026-12-07T13:27:58.7585662+01:00",
+  "Published": "2026-12-07T13:29:42.7618791+01:00",
   "Profile": {
     "Name": "ACC 3DOF",
     "Game": "ACC",
@@ -208,7 +208,7 @@
             "Dof": "Heave",
             "Enabled": true,
             "WeightPercent": 5,
-            "Invert": false
+            "Invert": true
           },
           {
             "Dof": "Sway",
@@ -220,7 +220,7 @@
             "Dof": "Surge",
             "Enabled": true,
             "WeightPercent": 30,
-            "Invert": false
+            "Invert": true
           },
           {
             "Dof": "TractionLoss",

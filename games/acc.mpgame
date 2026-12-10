@@ -2,13 +2,13 @@
   "Format": 1,
   "GameId": "ACC",
   "GameName": "Assetto Corsa Competizione",
-  "Version": 7,
+  "Version": 8,
   "Notes": "",
-  "Published": "2026-12-10T19:01:30.4504189+01:00",
+  "Published": "2026-12-10T19:02:08.8209012+01:00",
   "Profile": {
     "Name": "ACC 3DOF",
     "Game": "ACC",
-    "IntensityPercent": 100,
+    "IntensityPercent": 70.08196721311477,
     "ParkSpeed": 0.25,
     "Dofs": [
       {

@@ -2,9 +2,9 @@
   "Format": 1,
   "GameId": "ACC",
   "GameName": "Assetto Corsa Competizione",
-  "Version": 6,
+  "Version": 7,
   "Notes": "",
-  "Published": "2026-12-07T13:45:32.806228+01:00",
+  "Published": "2026-12-10T19:01:30.4504189+01:00",
   "Profile": {
     "Name": "ACC 3DOF",
     "Game": "ACC",
@@ -61,7 +61,7 @@
         "FullScale": 3,
         "GainPercent": 100,
         "Invert": false,
-        "SmoothingMs": 30,
+        "SmoothingMs": 50,
         "WashoutSeconds": 3,
         "DeadZone": 0
       },
@@ -100,6 +100,15 @@
         "SmoothingMs": 20,
         "WashoutSeconds": 0,
         "DeadZone": 0
+      },
+      {
+        "Dof": "Road",
+        "FullScale": 15,
+        "GainPercent": 100,
+        "Invert": false,
+        "SmoothingMs": 15,
+        "WashoutSeconds": 0.3,
+        "DeadZone": 0
       }
     ],
     "Axes": [
@@ -129,14 +138,14 @@
           },
           {
             "Dof": "Heave",
-            "Enabled": true,
+            "Enabled": false,
             "WeightPercent": 5,
             "Invert": false
           },
           {
             "Dof": "Sway",
             "Enabled": true,
-            "WeightPercent": 30,
+            "WeightPercent": 45,
             "Invert": false
           },
           {
@@ -167,6 +176,12 @@
             "Dof": "YawRate",
             "Enabled": false,
             "WeightPercent": 0,
+            "Invert": false
+          },
+          {
+            "Dof": "Road",
+            "Enabled": true,
+            "WeightPercent": 20,
             "Invert": false
           }
         ],
@@ -206,14 +221,14 @@
           },
           {
             "Dof": "Heave",
-            "Enabled": true,
+            "Enabled": false,
             "WeightPercent": 5,
             "Invert": true
           },
           {
             "Dof": "Sway",
             "Enabled": true,
-            "WeightPercent": 30,
+            "WeightPercent": 45,
             "Invert": false
           },
           {
@@ -245,6 +260,12 @@
             "Enabled": false,
             "WeightPercent": 0,
             "Invert": false
+          },
+          {
+            "Dof": "Road",
+            "Enabled": true,
+            "WeightPercent": 20,
+            "Invert": true
           }
         ],
         "Invert": false,
@@ -283,7 +304,7 @@
           },
           {
             "Dof": "Heave",
-            "Enabled": true,
+            "Enabled": false,
             "WeightPercent": 30,
             "Invert": false
           },
@@ -296,7 +317,7 @@
           {
             "Dof": "Surge",
             "Enabled": true,
-            "WeightPercent": 30,
+            "WeightPercent": 40,
             "Invert": false
           },
           {
@@ -321,6 +342,12 @@
             "Dof": "YawRate",
             "Enabled": false,
             "WeightPercent": 0,
+            "Invert": false
+          },
+          {
+            "Dof": "Road",
+            "Enabled": true,
+            "WeightPercent": 25,
             "Invert": false
           }
         ],
